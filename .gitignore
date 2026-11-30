@@ -22,3 +22,5 @@
 # /config.py
 critic*.pt
 /database/
+
+.DS_Store
